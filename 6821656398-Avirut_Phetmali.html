@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Member Registration</title>
+<style>
+    body {
+        background-color: white;
+        font-family: Arial;
+    }
+
+    .container {
+        width: 80%;
+        margin: auto;
+        background-color: white;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    h2 {
+        padding: 10px;
+        font-size: 20px;
+        border-bottom: 1px solid #ccc;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    td {
+        padding: 8px;
+    }
+
+    input, select, textarea {
+        width: 95%;
+        padding: 8px;
+        border: 1px solid #ccc;
+    }
+
+    textarea {
+        height: 80px;
+    }
+
+    button {
+        padding: 10px 25px;
+        border: 1px solid #ccc;
+        background-color: white;
+        cursor: pointer;
+    }
+
+    .buttons {
+        text-align: center;
+        margin-top: 20px;
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>821_241</h1>
+    <h2 style="text-align:center;">821_241 Registration Form</h2>
+
+    <form id="myForm">
+
+        <h2>Member Details</h2>
+
+        <table>
+            <tr>
+                <td>First Name *</td>
+                <td>Last Name *</td>
+                <td>Gender *</td>
+            </tr>
+
+            <tr>
+                <td><input type="text" required></td>
+                <td><input type="text" required></td>
+                <td>
+                    <select required>
+                        <option value="">Select</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Phone Number *</td>
+                <td>Email Address</td>
+                <td>Date of Birth *</td>
+            </tr>
+
+            <tr>
+                <td><input type="text" required></td>
+                <td><input type="email"></td>
+                <td><input type="date" required></td>
+            </tr>
+
+            <tr>
+                <td>Account Code *</td>
+                <td>Nickname *</td>
+                <td>Medical Conditions</td>
+            </tr>
+
+            <tr>
+                <td><input type="text" required></td>
+                <td><input type="text" required></td>
+                <td><input type="text"></td>
+            </tr>
+        </table>
+
+        <h2>Authorized Guardian</h2>
+
+        <table>
+            <tr>
+                <td>Full Name *</td>
+                <td>Relation *</td>
+                <td>Date of Birth *</td>
+            </tr>
+
+            <tr>
+                <td><input type="text" required></td>
+                <td>
+                    <select required>
+                        <option value="">Select</option>
+                        <option>Father</option>
+                        <option>Mother</option>
+                        <option>Brother</option>
+                        <option>Sister</option>
+                        <option>Other</option>
+                    </select>
+                </td>
+                <td><input type="date" required></td>
+            </tr>
+
+            <tr>
+                <td>Phone Number *</td>
+                <td>Address *</td>
+                <td>Email Address *</td>
+            </tr>
+
+            <tr>
+                <td><input type="text" required></td>
+                <td><input type="text" required></td>
+                <td><input type="email" required></td>
+            </tr>
+        </table>
+
+        <h2>Goals</h2>
+
+        <p>What Are Your Goals? *</p>
+        <textarea style="width:98%;" required></textarea>
+
+        <h2>How did you hear about us?</h2>
+
+        <p>Source *</p>
+
+        <select style="width:50%;" required>
+            <option value="">Select Source</option>
+            <option>Facebook</option>
+            <option>Instagram</option>
+            <option>TikTok</option>
+            <option>Friend</option>
+            <option>Website</option>
+            <option>Other</option>
+        </select>
+
+        <h2>Account Password</h2>
+
+        <table>
+            <tr>
+                <td>Username *</td>
+                <td>Password *</td>
+                <td>Confirm Password *</td>
+            </tr>
+
+            <tr>
+                <td>
+                    <input type="text" id="username" required>
+                </td>
+
+                <td>
+                    <input type="password" id="password" required>
+                </td>
+
+                <td>
+                    <input type="password" id="confirm" required>
+                </td>
+            </tr>
+        </table>
+
+        <div class="buttons">
+            <button type="reset" class="cancel">Cancel</button>
+            <button type="submit" class="create">Create</button>
+        </div>
+
+    </form>
+
+</div>
+
+<script>
+
+    document.getElementById("myForm").onsubmit = function(event) {
+
+        event.preventDefault();
+
+        var password = document.getElementById("password").value;
+        var confirm = document.getElementById("confirm").value;
+
+        if (password != confirm) {
+            alert("Password ไม่ตรงกัน");
+        }
+        else {
+            alert("Registration Successful!");
+        }
+
+    }
+
+</script>
+
+</body>
+</html>
